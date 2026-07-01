@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yağızdan Edaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+    <canvas id="heartCanvas"></canvas>
+
+    <div class="intro-screen" id="introScreen">
+        <div class="intro-card">
+            <h1 class="intro-title">Hoşgeldin Biricik Aşşkım</h1>
+            <p class="intro-subtitle">sana meektup varr (kimden acabammwahhh)</p>
+            <div class="heart-loader" id="startBtn"></div>
+            <p class="pulse-text">Giriş Yapmak İçin Kalbe Dokun</p>
+        </div>
+    </div>
+
+    <div class="universe" id="universe">
+        
+        <div class="envelope-scene" id="envelopeScene">
+            <div class="envelope" id="envelope">
+                <div class="flap-top"></div>
+                <div class="flap-left"></div>
+                <div class="flap-right"></div>
+                <div class="envelope-bottom"></div>
+                
+                <div class="wax-seal" id="sealHeart">❤️</div>
+
+                <div class="letter">
+                    <div class="letter-pages">
+                        
+                        <div class="page active" id="p1">
+                            <h3>İlk Günden Bugüne...</h3>
+                            <p>Balllım sevvgilim güzelimm, çok fazla söyleyebileceğim birşeyler maalesefki yok.  bugün seninle hayatlarımızı birleştireli, birbirimize "biz" diyeli tam iki(2!!![2 bebeğim iiii]) ay oldu. Hayatıma girdiğin o ilk andan itibaren dünyamı her türlü şşekilde nasıl güzelleştirdiğini,hayatımı renklendirdiğini sana kelimelerle anlatabilmem imkansız.</p>
+                        </div>
+
+                        <div class="page" id="p2">
+                            <h3>Benim Güvenli Limanım</h3>
+                            <p>Birlikte geçirdiğimiz her saniye, yüzündeki o tattlış(tatlış!!) gülümseme ve  ela gözlerinin içindeki o ışık içimde tarifi olmayan bir huzur oluşturuyor. Ne zaman modum düşse,üzülsem,kırılsam,sıkılsam,ağlasam, sesini duymak veya seni düşünmek günümü aydınlatıyooorr. Paylaştığımız her kahkaha için teşekkür ederimm(iiii fisstik).</p>
+                        </div>
+
+                        <div class="page" id="p3">
+                            <h3>Geleceğimize Doğru...</h3>
+                            <p>Biliyorum ki bu küçük birşey elimden üzgünümki bu gelebiliyoorr ama elimden geldiğince sana her baktığında yüzünü güldürecek dijitaldde olsa bir anı bırakmak istedim. Kalbimin ritmini değiştiren kız(bebekk),iyiki varsın,iyiki benimmsin, iyi ki sevgilimsin, iyiki beraberiz, aşkusum,ballımm ,hayatımmm,birtanemmm,herşeyiimm... Nice mutlu, aşk dolu aylara ve yıllara!</p>
+                        </div>
+
+                    </div>
+                    <button class="letter-btn" id="letterBtn">Devam Et ✨</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-container" id="galleryContainer">
+            <h2 class="gallery-title">Bizim En Güzel Anılarımız ✨ <br><span style="font-size: 1.1rem; color: #ff8fa3;">Büyütmek için fotoğrafların üzerine dokun!</span></h2>
+            
+            <div class="polaroid card-1">
+                <img src="birinci.png" alt="Anı 1">
+                <p>İlk Günümüz 📸</p>
+            </div>
+
+            <div class="polaroid card-2">
+                <img src="ikinci.png" alt="Anı 2">
+                <p>En Çok Güldüğümüz An 😂</p>
+            </div>
+
+            <div class="polaroid card-3">
+                <img src="ucuncu.png" alt="Anı 3">
+                <p>Huzur Bulduğum Yer</p>
+            </div>
+
+            <div class="polaroid card-4">
+                <img src="dorduncu.png" alt="Anı 4">
+                <p>Yol Arkadaşım ❤️</p>
+            </div>
+
+            <div class="polaroid card-5">
+                <img src="besinci.png" alt="Anı 5">
+                <p>Nice 2. Aylara! 🥂</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
